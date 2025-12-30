@@ -1,0 +1,31 @@
+.portal-box { background: lightblue; padding: 10px; }
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  margin: 100px auto;
+  width: 300px;
+}
+
+.tooltip {
+  position: fixed;
+  top: 20px;
+  background: black;
+  color: white;
+  padding: 5px;
+}
+
+.fade-in {
+  animation: fade 0.3s ease-in;
+}
+
+@keyframes fade {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
